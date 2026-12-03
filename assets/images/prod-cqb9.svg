@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620"><defs>
+  <linearGradient id="navyBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1830"/><stop offset="1" stop-color="#10233f"/>
+  </linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9eef5"/>
+  </linearGradient>
+  <linearGradient id="bodyWhite" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#f6f8fb"/><stop offset="1" stop-color="#e6ebf2"/>
+  </linearGradient>
+  <linearGradient id="toggleBlue" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#20498a"/><stop offset="1" stop-color="#1a3968"/>
+  </linearGradient>
+  <linearGradient id="glowLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2f6bc0" stop-opacity="0"/><stop offset=".5" stop-color="#9dc0ee"/><stop offset="1" stop-color="#2f6bc0" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="softGlow" cx=".5" cy=".35" r=".75">
+    <stop offset="0" stop-color="#2f6bc0" stop-opacity=".28"/><stop offset="1" stop-color="#2f6bc0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="artBg" cx=".5" cy=".28" r=".9">
+    <stop offset="0" stop-color="#f4f7fb"/><stop offset=".6" stop-color="#ffffff"/><stop offset="1" stop-color="#eef2f8"/>
+  </radialGradient></defs><rect width="800" height="620" fill="url(#artBg)"/>
+     <line x1="50" y1="0" x2="50" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="100" y1="0" x2="100" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="150" y1="0" x2="150" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="200" y1="0" x2="200" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="250" y1="0" x2="250" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="300" y1="0" x2="300" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="350" y1="0" x2="350" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="400" y1="0" x2="400" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="450" y1="0" x2="450" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="500" y1="0" x2="500" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="550" y1="0" x2="550" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="600" y1="0" x2="600" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="650" y1="0" x2="650" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="700" y1="0" x2="700" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="750" y1="0" x2="750" y2="620" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="50" x2="800" y2="50" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="100" x2="800" y2="100" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="150" x2="800" y2="150" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="200" x2="800" y2="200" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="250" x2="800" y2="250" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="300" x2="800" y2="300" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="350" x2="800" y2="350" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="400" x2="800" y2="400" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="450" x2="800" y2="450" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="500" x2="800" y2="500" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="550" x2="800" y2="550" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/><line x1="0" y1="600" x2="800" y2="600" stroke="#1a3968" stroke-opacity="0.045" stroke-width="1"/>
+     <circle cx="400" cy="260.4" r="230" fill="url(#softGlow)"/>
+     <g>
+    <ellipse cx="400" cy="397" rx="111.28" ry="13" fill="#1a3968" opacity=".12"/>
+    <rect x="305.84" y="389" width="188.32" height="10" rx="4" fill="#c9d3e0"/>
+    <rect x="305.84" y="389" width="188.32" height="4" rx="2" fill="#dde4ee"/>
+  </g><g>
+    <rect x="296" y="175" width="68" height="224" rx="7" fill="url(#bodyWhite)" stroke="#d8dfe8" stroke-width="1.6"/>
+    <rect x="296" y="175" width="7" height="224" rx="3" fill="#e8ecf2"/>
+    <!-- 接线端子 -->
+    <rect x="307.96" y="167" width="38.080000000000005" height="14" rx="3" fill="#cfd8e3"/>
+    <circle cx="327" cy="174" r="4.6" fill="#9aa6b5"/><rect x="325.8" y="170" width="2.4" height="8" rx="1.2" fill="#6e7987"/>
+    <rect x="307.96" y="389" width="38.080000000000005" height="14" rx="3" fill="#cfd8e3"/>
+    <circle cx="327" cy="396" r="4.6" fill="#9aa6b5"/><rect x="325.8" y="392" width="2.4" height="8" rx="1.2" fill="#6e7987"/>
+    <!-- 脱扣杆 -->
+    <path d="M313.4 240 q0 -14 12 -14 h10.88 q12 0 12 14 v15 q0 8 -10 8 h-13.600000000000001 q-10 0 -10 -8 z" fill="url(#toggleBlue)"/>
+    <rect x="318" y="210" width="18" height="5" rx="2.5" fill="#0e2c55" opacity=".55"/>
+    <!-- 指示窗 -->
+    <rect x="321" y="302.5" width="12" height="14" rx="2.5" fill="#ffffff" stroke="#d8dfe8"/>
+    <rect x="323.5" y="310" width="7" height="8" rx="1.5" fill="#20498a"/>
+    <!-- 标识 -->
+    <text x="327" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="9" fill="#1a3968">CHAC</text>
+    <text x="327" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#5c6675">CQB9a-63</text>
+  </g><g>
+    <rect x="369" y="175" width="68" height="224" rx="7" fill="url(#bodyWhite)" stroke="#d8dfe8" stroke-width="1.6"/>
+    <rect x="369" y="175" width="7" height="224" rx="3" fill="#e8ecf2"/>
+    <!-- 接线端子 -->
+    <rect x="380.96" y="167" width="38.080000000000005" height="14" rx="3" fill="#cfd8e3"/>
+    <circle cx="400" cy="174" r="4.6" fill="#9aa6b5"/><rect x="398.8" y="170" width="2.4" height="8" rx="1.2" fill="#6e7987"/>
+    <rect x="380.96" y="389" width="38.080000000000005" height="14" rx="3" fill="#cfd8e3"/>
+    <circle cx="400" cy="396" r="4.6" fill="#9aa6b5"/><rect x="398.8" y="392" width="2.4" height="8" rx="1.2" fill="#6e7987"/>
+    <!-- 脱扣杆 -->
+    <path d="M386.4 240 q0 -14 12 -14 h10.88 q12 0 12 14 v15 q0 8 -10 8 h-13.600000000000001 q-10 0 -10 -8 z" fill="url(#toggleBlue)"/>
+    <rect x="391" y="210" width="18" height="5" rx="2.5" fill="#0e2c55" opacity=".55"/>
+    <!-- 指示窗 -->
+    <rect x="394" y="302.5" width="12" height="14" rx="2.5" fill="#ffffff" stroke="#d8dfe8"/>
+    <rect x="396.5" y="310" width="7" height="8" rx="1.5" fill="#20498a"/>
+    <!-- 标识 -->
+    <text x="400" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="9" fill="#1a3968">CHAC</text>
+    <text x="400" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#5c6675">CQB9a-63</text>
+  </g><g>
+    <rect x="442" y="175" width="68" height="224" rx="7" fill="url(#bodyWhite)" stroke="#d8dfe8" stroke-width="1.6"/>
+    <rect x="442" y="175" width="7" height="224" rx="3" fill="#e8ecf2"/>
+    <!-- 接线端子 -->
+    <rect x="453.96" y="167" width="38.080000000000005" height="14" rx="3" fill="#cfd8e3"/>
+    <circle cx="473" cy="174" r="4.6" fill="#9aa6b5"/><rect x="471.8" y="170" width="2.4" height="8" rx="1.2" fill="#6e7987"/>
+    <rect x="453.96" y="389" width="38.080000000000005" height="14" rx="3" fill="#cfd8e3"/>
+    <circle cx="473" cy="396" r="4.6" fill="#9aa6b5"/><rect x="471.8" y="392" width="2.4" height="8" rx="1.2" fill="#6e7987"/>
+    <!-- 脱扣杆 -->
+    <path d="M459.4 240 q0 -14 12 -14 h10.88 q12 0 12 14 v15 q0 8 -10 8 h-13.600000000000001 q-10 0 -10 -8 z" fill="url(#toggleBlue)"/>
+    <rect x="464" y="210" width="18" height="5" rx="2.5" fill="#0e2c55" opacity=".55"/>
+    <!-- 指示窗 -->
+    <rect x="467" y="302.5" width="12" height="14" rx="2.5" fill="#ffffff" stroke="#d8dfe8"/>
+    <rect x="469.5" y="310" width="7" height="8" rx="1.5" fill="#20498a"/>
+    <!-- 标识 -->
+    <text x="473" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="9" fill="#1a3968">CHAC</text>
+    <text x="473" y="380" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#5c6675">CQB9a-63</text>
+  </g>
+     <text x="400" y="586" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" letter-spacing="6" fill="#1a3968" opacity=".8">10kA PERFORMANCE</text></svg>

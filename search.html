@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>站内搜索 — 浙江创奇电气股份有限公司</title>
+<meta name="description" content="搜索创奇电气网站的产品、新闻与页面内容。" />
+<meta name="robots" content="noindex" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a3968'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='900' font-size='12' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header"></header>
+
+<main id="main">
+  <section class="page-banner">
+    <div class="container">
+      <span class="en-cap">Search</span>
+      <h1>站内搜索</h1>
+      <nav class="crumbs" aria-label="面包屑">
+        <a href="index.html">网站首页</a><span class="sep">/</span><span aria-current="page">站内搜索</span>
+      </nav>
+    </div>
+  </section>
+
+  <section class="search-page-section" aria-label="搜索结果">
+    <div class="container">
+      <form class="search-page-form" id="searchPageForm" role="search">
+        <div class="field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label class="visually-hidden" for="q">搜索关键词</label>
+          <input id="q" name="q" type="search" placeholder="输入产品型号、新闻标题或关键词…" autocomplete="off" />
+        </div>
+        <button class="btn btn-primary" type="submit">搜索</button>
+      </form>
+      <p class="search-meta" id="searchMeta"></p>
+      <div id="results" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"></footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/search.js"></script>
+</body>
+</html>

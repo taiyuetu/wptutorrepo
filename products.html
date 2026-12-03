@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>产品中心 — 浙江创奇电气股份有限公司</title>
+<meta name="description" content="创奇电气全系列低压电器产品：传奇P/C系列、CQB47、CQB9系列小型断路器与漏电保护断路器、智能费控断路器、塑壳断路器、隔离开关及附件，通过CCC、CE、CB认证。" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a3968'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='900' font-size='12' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header"></header>
+
+<main id="main">
+  <section class="page-banner">
+    <div class="container">
+      <span class="en-cap">Product Center</span>
+      <h1>产品中心</h1>
+      <nav class="crumbs" aria-label="面包屑">
+        <a href="index.html">网站首页</a><span class="sep">/</span><span aria-current="page">产品中心</span>
+      </nav>
+    </div>
+  </section>
+
+  <section class="catalog-section" aria-label="产品目录">
+    <div class="container catalog-layout">
+
+      <!-- 主体目录 -->
+      <div class="catalog-main">
+        <div class="catalog-toolbar">
+          <p class="count" id="resultCount">共 <b>0</b> 款产品</p>
+          <label class="visually-hidden" for="sortSel">排序方式</label>
+          <select class="sort-select" id="sortSel">
+            <option value="default">默认排序</option>
+            <option value="model">型号 A→Z</option>
+            <option value="series">按系列</option>
+          </select>
+        </div>
+        <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+      </div>
+
+      <!-- 侧栏 -->
+      <aside class="catalog-side" aria-label="产品筛选">
+        <div class="side-panel">
+          <h3>产品搜索</h3>
+          <form class="side-search" id="sideSearch" role="search">
+            <label class="visually-hidden" for="sideQ">搜索产品</label>
+            <input id="sideQ" type="search" placeholder="输入型号，如 CQB2…" />
+            <button type="submit" aria-label="搜索">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </button>
+          </form>
+        </div>
+
+        <div class="side-panel">
+          <h3>产品分类</h3>
+          <ul class="cat-accordion" id="catTree"></ul>
+        </div>
+
+        <div class="side-panel">
+          <h3>最近新闻</h3>
+          <ul class="side-news" id="sideNews"></ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"></footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/products.js"></script>
+</body>
+</html>
