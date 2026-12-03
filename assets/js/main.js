@@ -259,12 +259,6 @@
         '  </div>' +
         '  <div class="footer-btm">' +
         '    <span>Copyright © 浙江创奇电气股份有限公司 版权所有</span>' +
-        '    <span class="beian-links">' +
-        '      <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener">浙ICP备20028282号-1</a>' +
-        '      <a class="beian" href="https://beian.mps.gov.cn/#/query/webSearch?code=33038202004154" target="_blank" rel="noopener">' +
-        '        <svg viewBox="0 0 14 14" aria-hidden="true"><rect width="14" height="14" rx="2" fill="#2b5eac"/><path d="M7 2.6 10.6 4v3c0 2.3-1.5 4-3.6 4.7C4.9 11 3.4 9.3 3.4 7V4z" fill="#fff"/></svg>' +
-        '        浙公网安备 33038202004154号</a>' +
-        '    </span>' +
         '  </div>' +
         '</div>';
     }

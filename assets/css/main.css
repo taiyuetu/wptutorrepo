@@ -1125,8 +1125,6 @@ button { font-family: inherit; cursor: pointer; }
 }
 .footer-btm a { color: rgba(255, 255, 255, .5); }
 .footer-btm a:hover { color: #fff; }
-.footer-btm .beian { display: inline-flex; align-items: center; gap: .4em; }
-.footer-btm .beian img, .footer-btm .beian svg { width: 14px; height: 14px; }
 
 /* ==========================================================================
    悬浮联络挂件
